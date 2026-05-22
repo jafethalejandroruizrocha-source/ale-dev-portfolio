@@ -687,3 +687,24 @@ body::before {
     box-shadow: 0 0 34px rgba(0, 229, 255, 0.22);
   }
 }
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.tech-list {
+  margin-top: 24px;
+  margin-bottom: 26px;
+}
+
+.project-buttons {
+  margin-top: auto;
+}
+
+.project-buttons .btn {
+  display: inline-block;
+  width: fit-content;
+  padding: 12px 22px;
+  font-size: 0.95rem;
+}
